@@ -2,17 +2,106 @@
 
 ### 🌐 Website: **[vrilyassluxion.github.io](https://vrilyassluxion.github.io/)**
 
-[![VrilyaSS Trading – start page](start.png)](https://vrilyassluxion.github.io/)
+All my projects at a glance – sorted by topic, each with a preview. Click a picture to open it.
+<sub>🇩🇪 Alle Projekte auf einen Blick, nach Themen geordnet – Bild anklicken zum Öffnen.</sub>
 
-| | |
-|---|---|
-| 📊 **[Smart Money Fear & Greed](https://vrilyassluxion.github.io/fear-greed/)** | futures, flows and macro – index, signals, chart, alerts |
-| 🔥 **[Liquidation Heatmap](https://vrilyassluxion.github.io/heatmap/)** | where the liquidations are – zones, bubbles, order book walls |
-| 🧰 **[Trading Tools](https://vrilyassluxion.github.io/tools/)** | MetaTrader, TradingView and desktop tools like the Fib Overlay |
-| ▶️ **[YouTube](https://vrilyassluxion.github.io/youtube/)** · **[Accounts](https://vrilyassluxion.github.io/accounts/)** | channels, playlists, strategies, indicators, brokers |
+[![VrilyaSS Trading – start page](img/start-neu.png)](https://vrilyassluxion.github.io/)
 
-[![Smart Money Fear & Greed – chart](fear-greed.png)](https://vrilyassluxion.github.io/fear-greed/)
+---
 
-**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions (tags v1 …) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) – Fib Overlay for any chart · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
+## 📈 Market analysis · Marktanalyse
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="fear-greed.png" alt="Smart Money Fear &amp; Greed"></a>
+<h3>📊 <a href="https://vrilyassluxion.github.io/fear-greed/">Smart Money Fear &amp; Greed</a></h3>
+Futures, flows and macro – index, signals, chart, alerts.<br>
+<sub>Code &amp; all versions: <a href="https://github.com/VrilyaSSLuxion/fear-greed-code">fear-greed-code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/heatmap.png" alt="Liquidation Heatmap"></a>
+<h3>🔥 <a href="https://vrilyassluxion.github.io/heatmap/">Liquidation Heatmap</a></h3>
+Where the liquidations are – zones, bubbles, order book walls, alerts with entry, SL and TP.
+</td>
+</tr>
+</table>
+
+## 🧰 Trading Tools
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/tools/"><img src="img/tools.png" alt="Trading Tools"></a>
+<h3>🧰 <a href="https://vrilyassluxion.github.io/tools/">Trading Tools</a></h3>
+MetaTrader, 460+ TradingView scripts, desktop tools and shortcuts – to view, test and download.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/ticker"><img src="img/ticker.png" alt="VrilyaSS Ticker"></a>
+<h3>₿ <a href="https://github.com/VrilyaSSLuxion/ticker">VrilyaSS Ticker</a></h3>
+The black Bitcoin ticker as its own Windows program: price in $ and €, liquidation clusters, longs/shorts – always on top.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/ticker/releases/latest">Download (Windows)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/fib-overlay"><img src="img/fib-overlay.png" alt="Fib Overlay"></a>
+<h3>📐 <a href="https://github.com/VrilyaSSLuxion/fib-overlay">Fib Overlay</a></h3>
+Fibonacci overlay (SK system) on top of any chart, with setups and TradingView-like drawing tools.
+</td>
+<td width="50%" valign="top">
+<h3>🖥️ <a href="https://github.com/VrilyaSSLuxion/quant-terminal">Quant Terminal – Windows edition</a></h3>
+Unofficial community build of the free Quant Terminal with a Windows launcher, banner switch and draggable drawings (MIT).
+</td>
+</tr>
+</table>
+
+## 🪟 Windows Tools
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/"><img src="img/aaachilm.png" alt="AAACHILM"></a>
+<h3>📱 <a href="https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht">AAACHILM – Smartphone app overview</a></h3>
+Which apps do I really need, on which phone? Device spec sheets, storage, subscriptions &amp; reminders – offline web app, installable on the phone.<br>
+<sub><a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/">Open the app</a> · 🇩🇪 Smartphone-App-Übersicht</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/windows-tools.png" alt="Windows Tools"></a>
+<h3>🪟 <a href="https://vrilyassluxion.github.io/windows-tools/">All Windows tools</a></h3>
+Programs and web apps for PC and phone – plus small helper scripts in <a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> (e.g. “fetch project from GitHub”).
+</td>
+</tr>
+</table>
+
+## 🎓 Knowledge & links · Wissen & Links
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/youtube/"><img src="img/youtube.png" alt="YouTube channels"></a>
+</td>
+<td width="50%" valign="top">
+<h3>▶️ <a href="https://vrilyassluxion.github.io/youtube/">YouTube channels</a></h3>
+Recommended trading channels with a short description.
+<h3>📚 More</h3>
+<a href="https://vrilyassluxion.github.io/playlisten/">Playlists</a> ·
+<a href="https://vrilyassluxion.github.io/strategien/">Strategies</a> ·
+<a href="https://vrilyassluxion.github.io/indikatoren/">Indicators</a> ·
+<a href="https://vrilyassluxion.github.io/ea-creators/">EA creators</a> ·
+<a href="https://vrilyassluxion.github.io/interviews/">Interviews</a> ·
+<a href="https://vrilyassluxion.github.io/kurse/">Courses</a> ·
+<a href="https://vrilyassluxion.github.io/anbieter/">Indicators &amp; EAs</a> ·
+<a href="https://vrilyassluxion.github.io/broker/">Brokers &amp; exchanges</a> ·
+<a href="https://vrilyassluxion.github.io/backtest/">Backtest</a> ·
+<a href="https://vrilyassluxion.github.io/propfirmen/">Prop firms</a> ·
+<a href="https://vrilyassluxion.github.io/accounts/">Accounts</a>
+</td>
+</tr>
+</table>
+
+---
+
+**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
 <sub>🇩🇪 Deutsch: Die Website gibt es auf Deutsch, Englisch und Arabisch (Sprachwahl oben rechts). Keine Anlageberatung. „Smart Money Fear & Greed“ ist ein Nachbau im Stil von Smart Money Crypto – keine offizielle Seite.</sub>
