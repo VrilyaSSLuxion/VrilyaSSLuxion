@@ -9,9 +9,9 @@ All my projects at a glance – sorted by topic, each with a preview. Click a he
 
 ---
 
-<h2><a href="https://vrilyassluxion.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%88%20Market%20analysis%20%C2%B7%20Marktanalyse-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Market analysis" height="34"></a></h2>
+<h2><a href="https://vrilyassluxion.github.io/"><img src="img/btn/marktanalyse.svg" alt="Market analysis" height="46"></a></h2>
 
-<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Smart%20Money%20Fear%20%26%20Greed-b34fae?style=for-the-badge" alt="Smart Money Fear & Greed" height="30"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="https://img.shields.io/badge/%F0%9F%94%A5%20Liquidation%20Heatmap-b34fae?style=for-the-badge" alt="Liquidation Heatmap" height="30"></a>
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn/fear-greed.svg" alt="Smart Money Fear & Greed" height="38"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn/heatmap.svg" alt="Liquidation Heatmap" height="38"></a>
 
 <table>
 <tr>
@@ -29,7 +29,7 @@ Where the liquidations are – zones, bubbles, order book walls, alerts with ent
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/tools/"><img src="https://img.shields.io/badge/%F0%9F%A7%B0%20Trading%20Tools-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Trading Tools" height="34"></a></h2>
+<h2><a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn/trading-tools.svg" alt="Trading Tools" height="46"></a></h2>
 
 <table>
 <tr>
@@ -58,7 +58,7 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/windows-tools/"><img src="https://img.shields.io/badge/%F0%9F%AA%9F%20Windows%20Tools-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Windows Tools" height="34"></a></h2>
+<h2><a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn/windows-tools.svg" alt="Windows Tools" height="46"></a></h2>
 
 <table>
 <tr>
@@ -88,7 +88,7 @@ Fetches a project folder from GitHub to the PC – with a folder picker for the 
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/lernen/"><img src="https://img.shields.io/badge/%F0%9F%8E%93%20Learning%20%C2%B7%20Lernen-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Learning" height="34"></a></h2>
+<h2><a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn/lernen.svg" alt="Learning" height="46"></a></h2>
 
 <table>
 <tr>
@@ -102,7 +102,7 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%9A%20Knowledge%20%26%20links%20%C2%B7%20Wissen%20%26%20Links-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Knowledge & links" height="34"></a></h2>
+<h2><a href="https://vrilyassluxion.github.io/"><img src="img/btn/wissen.svg" alt="Knowledge & links" height="46"></a></h2>
 
 <table>
 <tr>
