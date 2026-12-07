@@ -7,11 +7,11 @@ All my projects at a glance – sorted by topic, each with a preview. Click a he
 
 [![VrilyaSS Trading – start page](img/start-neu.png)](https://vrilyassluxion.github.io/)
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/marktanalyse.svg" width="100%" alt="Marktanalyse · Market analysis"></a>
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/marktanalyse.svg" width="100%" alt="Marktanalyse · Market analysis"></a>
 
-<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn2/fear-greed.svg" alt="Smart Money Fear & Greed" height="40"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn2/heatmap.svg" alt="Liquidation Heatmap" height="40"></a>
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn3/fear-greed.svg" alt="Smart Money Fear & Greed" height="40"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn3/heatmap.svg" alt="Liquidation Heatmap" height="40"></a>
 
 <table>
 <tr>
@@ -29,9 +29,9 @@ Where the liquidations are – zones, bubbles, order book walls, alerts with ent
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn2/trading-tools.svg" width="100%" alt="Trading Tools"></a>
+<a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn3/trading-tools.svg" width="100%" alt="Trading Tools"></a>
 
 <table>
 <tr>
@@ -60,9 +60,9 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn2/windows-tools.svg" width="100%" alt="Windows Tools"></a>
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn3/windows-tools.svg" width="100%" alt="Windows Tools"></a>
 
 <table>
 <tr>
@@ -92,9 +92,9 @@ Fetches a project folder from GitHub to the PC – with a folder picker for the 
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn2/lernen.svg" width="100%" alt="Lernen · Learning"></a>
+<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn3/lernen.svg" width="100%" alt="Lernen · Learning"></a>
 
 <table>
 <tr>
@@ -108,9 +108,9 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://www.mozilla.org/firefox/"><img src="img/btn2/firefox.svg" width="100%" alt="Firefox – Add-ons & Theme"></a>
+<a href="https://www.mozilla.org/firefox/"><img src="img/btn3/firefox.svg" width="100%" alt="Firefox – Add-ons & Theme"></a>
 
 <sub>🚧 Im Aufbau – Liste wird noch vervollständigt · <i>under construction</i></sub>
 
@@ -140,9 +140,9 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn2/pc-programme.svg" width="100%" alt="PC-Programme · PC programs"></a>
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn3/pc-programme.svg" width="100%" alt="PC-Programme · PC programs"></a>
 
 <sub>🚧 Im Aufbau – Programme, die ich am PC nutze, mit Link zur offiziellen Seite · <i>under construction</i></sub>
 
@@ -161,9 +161,9 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/webseiten.svg" width="100%" alt="Webseiten & Links · Websites"></a>
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/webseiten.svg" width="100%" alt="Webseiten & Links · Websites"></a>
 
 <sub>🚧 Im Aufbau · <i>under construction</i></sub>
 
@@ -180,9 +180,9 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/wissen.svg" width="100%" alt="Wissen & Links · Knowledge"></a>
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/wissen.svg" width="100%" alt="Wissen & Links · Knowledge"></a>
 
 <table>
 <tr>
@@ -208,7 +208,7 @@ Recommended trading channels with a short description.
 </tr>
 </table>
 
-<img src="img/btn2/trenner.svg" width="100%" alt="">
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
 **Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
