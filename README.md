@@ -61,7 +61,7 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/"><img src="img/aaachilm.png" alt="AAACHILM"></a>
+<a href="https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht"><img src="img/aaachilm.png" alt="AAACHILM"></a>
 <h3>📱 <a href="https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht">AAACHILM – Smartphone app overview</a></h3>
 Which apps do I really need, on which phone? Device spec sheets, storage, subscriptions &amp; reminders – offline web app, installable on the phone.<br>
 <sub><a href="https://vrilyassluxion.github.io/AAACHILM-Smartphone-App-Uebersicht/">Open the app</a> · 🇩🇪 Smartphone-App-Übersicht</sub>
