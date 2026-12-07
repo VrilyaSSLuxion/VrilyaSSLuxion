@@ -2,14 +2,16 @@
 
 ### 🌐 Website: **[vrilyassluxion.github.io](https://vrilyassluxion.github.io/)**
 
-All my projects at a glance – sorted by topic, each with a preview. Click a picture to open it.
-<sub>🇩🇪 Alle Projekte auf einen Blick, nach Themen geordnet – Bild anklicken zum Öffnen.</sub>
+All my projects at a glance – sorted by topic, each with a preview. Click a heading button or a picture to open it.
+<sub>🇩🇪 Alle Projekte auf einen Blick, nach Themen geordnet – Überschrift-Knopf oder Bild anklicken zum Öffnen.</sub>
 
 [![VrilyaSS Trading – start page](img/start-neu.png)](https://vrilyassluxion.github.io/)
 
 ---
 
-## 📈 Market analysis · Marktanalyse
+<h2><a href="https://vrilyassluxion.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%88%20Market%20analysis%20%C2%B7%20Marktanalyse-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Market analysis" height="34"></a></h2>
+
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Smart%20Money%20Fear%20%26%20Greed-b34fae?style=for-the-badge" alt="Smart Money Fear & Greed" height="30"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="https://img.shields.io/badge/%F0%9F%94%A5%20Liquidation%20Heatmap-b34fae?style=for-the-badge" alt="Liquidation Heatmap" height="30"></a>
 
 <table>
 <tr>
@@ -27,7 +29,7 @@ Where the liquidations are – zones, bubbles, order book walls, alerts with ent
 </tr>
 </table>
 
-## 🧰 Trading Tools
+<h2><a href="https://vrilyassluxion.github.io/tools/"><img src="https://img.shields.io/badge/%F0%9F%A7%B0%20Trading%20Tools-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Trading Tools" height="34"></a></h2>
 
 <table>
 <tr>
@@ -56,7 +58,7 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 </table>
 
-## 🪟 Windows Tools
+<h2><a href="https://vrilyassluxion.github.io/windows-tools/"><img src="https://img.shields.io/badge/%F0%9F%AA%9F%20Windows%20Tools-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Windows Tools" height="34"></a></h2>
 
 <table>
 <tr>
@@ -69,12 +71,38 @@ Which apps do I really need, on which phone? Device spec sheets, storage, subscr
 <td width="50%" valign="top">
 <a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/windows-tools.png" alt="Windows Tools"></a>
 <h3>🪟 <a href="https://vrilyassluxion.github.io/windows-tools/">All Windows tools</a></h3>
-Programs and web apps for PC and phone – plus small helper scripts in <a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> (e.g. “fetch project from GitHub”).
+Programs and web apps for PC and phone, plus small helper scripts.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📶 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/wlan-passwoerter">WLAN passwords · WLAN-Passwörter</a></h3>
+Shows all Wi-Fi networks saved on your own PC together with their password – one double-click, optionally saved as a text file on the desktop.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/wlan-passwoerter/WLAN-Passwoerter_v1.bat">Download (BAT, Windows)</a> · admin prompt required · only for your own PC</sub>
+</td>
+<td width="50%" valign="top">
+<h3>📥 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/projekt-holen">Fetch project · Projekt holen</a></h3>
+Fetches a project folder from GitHub to the PC – with a folder picker for the target.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> – all small helper scripts</sub>
 </td>
 </tr>
 </table>
 
-## 🎓 Knowledge & links · Wissen & Links
+<h2><a href="https://vrilyassluxion.github.io/lernen/"><img src="https://img.shields.io/badge/%F0%9F%8E%93%20Learning%20%C2%B7%20Lernen-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Learning" height="34"></a></h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/lernen.png" alt="Lernen für Kinder"></a>
+</td>
+<td width="50%" valign="top">
+<h3>🎓 <a href="https://vrilyassluxion.github.io/lernen/">Learning for kids · Lernen für Kinder</a></h3>
+Colourful learning materials to print – for preschool and the first school years: ABC learning boards, reading sheets, maths boards (planned).
+</td>
+</tr>
+</table>
+
+<h2><a href="https://vrilyassluxion.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%9A%20Knowledge%20%26%20links%20%C2%B7%20Wissen%20%26%20Links-%C3%B6ffnen%20%2F%20open%20%E2%86%97-f6c453?style=for-the-badge&labelColor=2a1438" alt="Knowledge & links" height="34"></a></h2>
 
 <table>
 <tr>
