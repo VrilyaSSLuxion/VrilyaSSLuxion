@@ -7,11 +7,11 @@ All my projects at a glance – sorted by topic, each with a preview. Click a he
 
 [![VrilyaSS Trading – start page](img/start-neu.png)](https://vrilyassluxion.github.io/)
 
----
+<img src="img/btn2/trenner.svg" width="100%" alt="">
 
-<h2><a href="https://vrilyassluxion.github.io/"><img src="img/btn/marktanalyse.svg" alt="Market analysis" height="46"></a></h2>
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/marktanalyse.svg" width="100%" alt="Marktanalyse · Market analysis"></a>
 
-<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn/fear-greed.svg" alt="Smart Money Fear & Greed" height="38"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn/heatmap.svg" alt="Liquidation Heatmap" height="38"></a>
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn2/fear-greed.svg" alt="Smart Money Fear & Greed" height="40"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn2/heatmap.svg" alt="Liquidation Heatmap" height="40"></a>
 
 <table>
 <tr>
@@ -29,7 +29,9 @@ Where the liquidations are – zones, bubbles, order book walls, alerts with ent
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn/trading-tools.svg" alt="Trading Tools" height="46"></a></h2>
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn2/trading-tools.svg" width="100%" alt="Trading Tools"></a>
 
 <table>
 <tr>
@@ -58,7 +60,9 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn/windows-tools.svg" alt="Windows Tools" height="46"></a></h2>
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn2/windows-tools.svg" width="100%" alt="Windows Tools"></a>
 
 <table>
 <tr>
@@ -88,7 +92,9 @@ Fetches a project folder from GitHub to the PC – with a folder picker for the 
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn/lernen.svg" alt="Learning" height="46"></a></h2>
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn2/lernen.svg" width="100%" alt="Lernen · Learning"></a>
 
 <table>
 <tr>
@@ -102,7 +108,81 @@ Colourful learning materials to print – for preschool and the first school yea
 </tr>
 </table>
 
-<h2><a href="https://vrilyassluxion.github.io/"><img src="img/btn/wissen.svg" alt="Knowledge & links" height="46"></a></h2>
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://www.mozilla.org/firefox/"><img src="img/btn2/firefox.svg" width="100%" alt="Firefox – Add-ons & Theme"></a>
+
+<sub>🚧 Im Aufbau – Liste wird noch vervollständigt · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🧩 Add-ons</h3>
+<table>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Adblock+Plus">Adblock Plus</a></td><td>Werbung blocken</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+DownloadHelper">Video DownloadHelper</a></td><td>Videos von Webseiten speichern</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+Speed+Controller">Video Speed Controller</a></td><td>Videos schneller/langsamer abspielen</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Lightshot">Lightshot</a></td><td>Screenshot-Werkzeug</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Imagus">Imagus</a></td><td>Bilder beim Drüberfahren vergrößern</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Uhrzeiten anderer Zeitzonen in der Leiste</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Go+To+Playing+Tab">Go To Playing Tab</a></td><td>springt zum Tab, der gerade Ton abspielt</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Dark+Reader">Dark Reader</a></td><td>dunkler Modus für jede Seite</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradingView+Enhancement+Suite">TradingView Enhancement Suite</a></td><td>Zusatzfunktionen für TradingView</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Matrix+New+Tab">Matrix New Tab</a></td><td>Matrix-Regen im neuen Tab</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Media+Downloader+Unleashed">Media Downloader Unleashed</a></td><td>Medien herunterladen</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=IDM+Integration+Module">IDM Integration Module</a></td><td>Internet Download Manager im Browser</td></tr>
+</table>
+</td>
+<td width="50%" valign="top">
+<h3>🎨 Theme</h3>
+<b><a href="https://addons.mozilla.org/de/firefox/search/?q=Animated+Matrix+Reloaded">Animated Matrix Reloaded</a></b> – animierter Matrix-Hintergrund für Firefox <sub>(Name wird noch geprüft)</sub>
+</td>
+</tr>
+</table>
+
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn2/pc-programme.svg" width="100%" alt="PC-Programme · PC programs"></a>
+
+<sub>🚧 Im Aufbau – Programme, die ich am PC nutze, mit Link zur offiziellen Seite · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>🎥 Aufnahme &amp; Medien</b><br><a href="https://obsproject.com/">OBS Studio</a> · <a href="https://www.videolan.org/vlc/">VLC Player</a></td>
+<td width="50%" valign="top"><b>📈 Trading</b><br><a href="https://www.tradingview.com/desktop/">TradingView Desktop</a> · <a href="https://www.metatrader4.com/">MetaTrader 4</a> · <a href="https://www.metatrader5.com/">MetaTrader 5</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🌍 Browser &amp; Chat</b><br><a href="https://www.mozilla.org/firefox/">Firefox</a> · <a href="https://www.torproject.org/">Tor Browser</a> · <a href="https://desktop.telegram.org/">Telegram</a> · <a href="https://discord.com/download">Discord</a></td>
+<td width="50%" valign="top"><b>🌡️ Hardware &amp; System</b><br><a href="https://www.hwinfo.com/">HWiNFO</a> · <a href="https://www.cpuid.com/softwares/hwmonitor.html">CPUID HWMonitor</a> · <a href="https://www.iobit.com/de/driver-booster.php">Driver Booster</a> · <a href="https://www.partitionwizard.com/">MiniTool Partition Wizard</a> · <a href="https://rufus.ie/">Rufus</a> · <a href="https://www.timesynctool.com/">NetTime</a> · <a href="https://learn.microsoft.com/windows/powertoys/">PowerToys</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🎨 Desktop-Look</b><br><a href="https://www.rocksdanister.com/lively/">Lively Wallpaper</a> · <a href="https://github.com/TranslucentTB/TranslucentTB">TranslucentTB</a></td>
+<td width="50%" valign="top"><b>🎮 Emulatoren</b><br><a href="https://rpcs3.net/">RPCS3 (PS3)</a></td>
+</tr>
+</table>
+
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/webseiten.svg" width="100%" alt="Webseiten & Links · Websites"></a>
+
+<sub>🚧 Im Aufbau · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📺 Serien &amp; TV</h3>
+<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge meiner Serien?
+</td>
+<td width="50%" valign="top">
+<h3>🍥 Anime</h3>
+<a href="https://www.crunchyroll.com/de/">Crunchyroll</a> – Platzhalter, Liste folgt
+</td>
+</tr>
+</table>
+
+<img src="img/btn2/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn2/wissen.svg" width="100%" alt="Wissen & Links · Knowledge"></a>
 
 <table>
 <tr>
@@ -128,7 +208,7 @@ Recommended trading channels with a short description.
 </tr>
 </table>
 
----
+<img src="img/btn2/trenner.svg" width="100%" alt="">
 
 **Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
