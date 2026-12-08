@@ -2,14 +2,16 @@
 
 ### 🌐 Website: **[vrilyassluxion.github.io](https://vrilyassluxion.github.io/)**
 
-All my projects at a glance – sorted by topic, each with a preview. Click a picture to open it.
-<sub>🇩🇪 Alle Projekte auf einen Blick, nach Themen geordnet – Bild anklicken zum Öffnen.</sub>
+All my projects at a glance – sorted by topic, each with a preview. Click a heading button or a picture to open it.
+<sub>🇩🇪 Alle Projekte auf einen Blick, nach Themen geordnet – Überschrift-Knopf oder Bild anklicken zum Öffnen.</sub>
 
 [![VrilyaSS Trading – start page](img/start-neu.png)](https://vrilyassluxion.github.io/)
 
----
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
-## 📈 Market analysis · Marktanalyse
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/marktanalyse.svg" width="100%" alt="Marktanalyse · Market analysis"></a>
+
+<a href="https://vrilyassluxion.github.io/fear-greed/"><img src="img/btn3/fear-greed.svg" alt="Smart Money Fear & Greed" height="40"></a> <a href="https://vrilyassluxion.github.io/heatmap/"><img src="img/btn3/heatmap.svg" alt="Liquidation Heatmap" height="40"></a>
 
 <table>
 <tr>
@@ -27,7 +29,9 @@ Where the liquidations are – zones, bubbles, order book walls, alerts with ent
 </tr>
 </table>
 
-## 🧰 Trading Tools
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/tools/"><img src="img/btn3/trading-tools.svg" width="100%" alt="Trading Tools"></a>
 
 <table>
 <tr>
@@ -56,7 +60,9 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 </table>
 
-## 🪟 Windows Tools
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn3/windows-tools.svg" width="100%" alt="Windows Tools"></a>
 
 <table>
 <tr>
@@ -69,12 +75,226 @@ Which apps do I really need, on which phone? Device spec sheets, storage, subscr
 <td width="50%" valign="top">
 <a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/windows-tools.png" alt="Windows Tools"></a>
 <h3>🪟 <a href="https://vrilyassluxion.github.io/windows-tools/">All Windows tools</a></h3>
-Programs and web apps for PC and phone – plus small helper scripts in <a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> (e.g. “fetch project from GitHub”).
+Programs and web apps for PC and phone, plus small helper scripts.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📶 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/wlan-passwoerter">WLAN passwords · WLAN-Passwörter</a></h3>
+Shows all Wi-Fi networks saved on your own PC together with their password – one double-click, optionally saved as a text file on the desktop.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/wlan-passwoerter/WLAN-Passwoerter_v1.bat">Download (BAT, Windows)</a> · admin prompt required · only for your own PC</sub>
+</td>
+<td width="50%" valign="top">
+<h3>📥 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/projekt-holen">Fetch project · Projekt holen</a></h3>
+Fetches a project folder from GitHub to the PC – with a folder picker for the target.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> – all small helper scripts</sub>
 </td>
 </tr>
 </table>
 
-## 🎓 Knowledge & links · Wissen & Links
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/btn3/lernen.svg" width="100%" alt="Lernen · Learning"></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/lernen/"><img src="img/lernen.png" alt="Lernen für Kinder"></a>
+</td>
+<td width="50%" valign="top">
+<h3>🎓 <a href="https://vrilyassluxion.github.io/lernen/">Learning for kids · Lernen für Kinder</a></h3>
+Colourful learning materials to print – for preschool and the first school years: ABC learning boards, reading sheets, maths boards (planned).
+</td>
+</tr>
+</table>
+
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://www.mozilla.org/firefox/"><img src="img/btn3/firefox.svg" width="100%" alt="Firefox – Add-ons & Theme"></a>
+
+<sub>🚧 Im Aufbau · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+<h3>🎨 Themes</h3>
+⭐ <b><a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-reloaded/">Animated Matrix Reloaded</a></b> – <b>mein aktives Theme</b> (von Marac), Matrix mit bunteren Farben<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-gif/">Animated Matrix</a> – das Original (von trinxery)<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/hacker-animated/">Hacker (Animated)</a> – animierter Code in Grün (von That Tall Guy)
+</td>
+<td width="40%" valign="top">
+<h3>🆕 Neuer Tab</h3>
+<a href="https://addons.mozilla.org/de/firefox/addon/matrix-new-tab-replacer/">Matrix new tab</a> – Matrix-Hintergrund mit Wetter, Krypto und Kalender (von Trefmat)
+</td>
+</tr>
+</table>
+
+<h3>🧩 Add-ons (16)</h3>
+<table>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Adblock+Plus">Adblock Plus</a></td><td>Werbung blocken</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/addon/ublock-origin/">uBlock Origin</a></td><td>sparsamer Werbeblocker</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+DownloadHelper">Video DownloadHelper</a></td><td>Videos von Webseiten speichern</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Easy+Youtube+Video+Downloader+Express">Easy Youtube Video Downloader Express</a></td><td>YouTube als MP3/MP4</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Media+Downloader+Unleashed">Media Downloader Unleashed!!</a></td><td>Videos, Musik, Untertitel laden</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=IDM+Integration+Module">IDM Integration Module</a></td><td>Internet Download Manager im Browser</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+Speed+Controller">Video Speed Controller</a></td><td>Videos schneller/langsamer</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Go+To+Playing+Tab">Go To Playing Tab</a></td><td>springt zum Tab mit Ton</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Imagus">Imagus</a></td><td>Bilder beim Drüberfahren groß</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Weltuhren unten in der Leiste<br><sub>bei mir: Handelszeiten Tokio 1–10 · London 9–18 · New York 14–23 Uhr</sub></td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradeSage">TradeSage – TradingView Enhancement Suite</a></td><td>Trading-Helfer mit Pine-Script-Generator</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=eBacktesting">eBacktesting.com</a></td><td>Trades in TradingView simulieren &amp; Journal</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradingView+Adblock+Panel+Remover">TradingView Adblock Panel Remover</a></td><td>entfernt das Adblock-Fenster bei TradingView</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Torrent+Finder">Torrent Finder</a></td><td>Suche über Torrent-Finder.com</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Anpassbare+Tableistenfarbe">Anpassbare Tableistenfarbe</a></td><td>Tab-Leiste in Seitenfarbe</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Google+Meet+Matrix+Rain">Google Meet Matrix Rain</a></td><td>Matrix-Regen in Google Meet</td></tr>
+</table>
+
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/windows-tools/"><img src="img/btn3/pc-programme.svg" width="100%" alt="PC-Programme · PC programs"></a>
+
+<sub>🚧 Im Aufbau – Programme, die ich am PC nutze, mit Link zur offiziellen Seite · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>🎥 Aufnahme &amp; Medien</b><br><a href="https://obsproject.com/">OBS Studio</a> · <a href="https://www.videolan.org/vlc/">VLC Player</a></td>
+<td width="50%" valign="top"><b>📈 Trading</b><br><a href="https://www.tradingview.com/desktop/">TradingView Desktop</a> · <a href="https://www.metatrader4.com/">MetaTrader 4</a> · <a href="https://www.metatrader5.com/">MetaTrader 5</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🌍 Browser &amp; Chat</b><br><a href="https://www.mozilla.org/firefox/">Firefox</a> · <a href="https://www.torproject.org/">Tor Browser</a> · <a href="https://desktop.telegram.org/">Telegram</a> · <a href="https://discord.com/download">Discord</a></td>
+<td width="50%" valign="top"><b>🌡️ Hardware &amp; System</b><br><a href="https://www.hwinfo.com/">HWiNFO</a> · <a href="https://www.cpuid.com/softwares/hwmonitor.html">CPUID HWMonitor</a> · <a href="https://www.iobit.com/de/driver-booster.php">Driver Booster</a> · <a href="https://www.partitionwizard.com/">MiniTool Partition Wizard</a> · <a href="https://rufus.ie/">Rufus</a> · <a href="https://www.timesynctool.com/">NetTime</a> · <a href="https://learn.microsoft.com/windows/powertoys/">PowerToys</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🎨 Desktop-Look</b><br><a href="https://www.rocksdanister.com/lively/">Lively Wallpaper</a> · <a href="https://github.com/TranslucentTB/TranslucentTB">TranslucentTB</a></td>
+<td width="50%" valign="top"><b>🎮 Emulatoren</b><br><a href="https://rpcs3.net/">RPCS3 (PS3)</a></td>
+</tr>
+</table>
+
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/webseiten.svg" width="100%" alt="Webseiten & Links · Websites"></a>
+
+<sub>🚧 Im Aufbau · <i>under construction</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 KI</h3>
+<a href="https://claude.ai/">Claude</a><br>
+<a href="https://chatgpt.com/">ChatGPT</a><br>
+<a href="https://chat.deepseek.com/">DeepSeek</a><br>
+<a href="https://chat.qwen.ai/">Qwen</a><br>
+<b>KI-Begleiter:</b> <a href="https://elushis.itch.io/cielchan-desktop-ai-companion-free">CielChan</a> – Anime-KI für den Desktop, offline
+</td>
+<td width="50%" valign="top">
+<h3>📧 E-Mail</h3>
+<a href="https://mail.google.com/">Gmail</a><br>
+<a href="https://mail.proton.me/">Proton Mail</a> – verschlüsselt<br>
+<a href="https://web.de/">WEB.DE</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📈 Trading – Charts &amp; Plattformen</h3>
+<a href="https://www.tradingview.com/">TradingView</a><br>
+<a href="https://alertsify.com/tradingview-alternative">Alertsify</a> – kostenlose TradingView-Alternative<br>
+<a href="https://www.luxalgo.com/">LuxAlgo</a><br>
+<a href="https://zalgo.trade/">Zalgo</a> – Charts mit eingebauter KI<br>
+<a href="https://openmarket.xyz/">OpenMarket</a><br>
+<a href="https://dexscreener.com/">DexScreener</a> – Krypto-Coins auf Solana &amp; Co.<br>
+<a href="https://thefreechart.com/de">TheFreeChart</a> – Börsengeschichte
+</td>
+<td width="50%" valign="top">
+<h3>🔥 Trading – Liquidationen &amp; Stimmung</h3>
+<a href="https://futuresfeargreed.com/">Futures Fear &amp; Greed</a> – Original-Index<br>
+<a href="https://www.coinglass.com/LiquidationHeatMap">CoinGlass</a> – Liquidation Heatmap<br>
+<a href="https://coinank.com/chart/derivatives/liq-heat-map/BTCUSDT/1d">CoinAnk</a> – Liquidation Heatmap<br>
+<a href="https://liquidate.fun/">liquidate.fun</a> – Liquidationen live
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏦 Börsen &amp; Broker</h3>
+<a href="https://www.bitunix.com/">Bitunix</a><br>
+<a href="https://bingx.com/">BingX</a><br>
+<a href="https://roboforex.com/forex-trading/platforms/metatrader5-mt5/">RoboForex</a> – MetaTrader 4 &amp; 5 Download
+</td>
+<td width="50%" valign="top">
+<h3>🎲 Binäroptionen</h3>
+<a href="https://pocketoption.com/">Pocket Option</a><br>
+<a href="https://pocketsniper.com/">PocketSniper</a> – Money-Management für Pocket Option<br>
+babaoption.com – <sub>wird noch geprüft</sub><br>
+<sub>⚠️ Hohes Risiko – keine Anlageberatung</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧰 Indikatoren, EAs &amp; Lernen</h3>
+<a href="https://jazibtrading.com/">JazibTrading</a> – kostenlose Forex-EAs &amp; Indikatoren<br>
+<a href="https://ritishlabs.com/free-resources">RitishLabs</a> – KI-Trading-Bot-Anleitungen<br>
+<a href="https://www.wwa.pro/">WWA</a> – Wealth Warriors Alliance
+</td>
+<td width="50%" valign="top">
+<h3>📺 TV-Shows &amp; Serien-Planer</h3>
+<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge?<br>
+<a href="https://tomodachi.de/japan-tv-planer/">Japan TV-Planer</a> – Anime no Tomodachi e.V.<br>
+<a href="https://anilist.co/">AniList</a> – Anime-Liste<br>
+<a href="https://www.toggo.de/">TOGGO</a> – z. B. Pokémon Horizonte
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🥇 Gold-TV</h3>
+Gold Rush · The Curse of Oak Island · Treasure Island · Archive X · The Proof Is Out There · Mysteries from Above · The Unbelievable (Dan Aykroyd) · Paranormal Caught on Camera · A Very Haunted Renovation · Shadows &amp; Dust · 1 Euro House · Michael Palin in the Philippines · LEGO One Piece · Eat Well For Less NZ · Jamie's 20 Minute Meals
+</td>
+<td width="50%" valign="top">
+<h3>📻 Online-Radio</h3>
+<a href="https://www.coasttocoastam.com/">Coast to Coast AM</a> – US-Nachtradio: Mystery &amp; Wissenschaft<br>
+<a href="https://cropfm.at/">CROPfm</a> – Netzradio mit Livestream &amp; Archiv
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📰 Nachrichten &amp; Grenzwissen</h3>
+<a href="https://www.grewi.de/">GreWi</a> – Grenzwissenschaft aktuell
+</td>
+<td width="50%" valign="top">
+<h3>⚡ Freie Energie</h3>
+<b>Bessler-Rad:</b> <a href="http://besslerrad.de/">besslerrad.de</a> · <a href="http://heizungsvergleich.de/bessler1.htm">Geheimnis gelüftet?</a> · <a href="https://www.besslerwheel.com/forum/">BesslerWheel-Forum</a><br>
+<a href="http://borderlands.de/">Borderlands of Science</a> – mit NET-Journal<br>
+<a href="https://www.rexresearch.com/">Rex Research</a> – Erfindungen &amp; Patente
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎮 Games</h3>
+<a href="https://www.adventure-treff.de/">Adventure-Treff</a><br>
+<a href="https://www.adventurecorner.de/">Adventure Corner</a><br>
+<a href="https://www.speedrun.com/">Speedrun.com</a><br>
+<a href="https://www.systemrequirementslab.com/cyri">Can You Run It</a> – läuft das Spiel auf meinem PC?
+</td>
+<td width="50%" valign="top">
+<h3>🎁 Adventskalender</h3>
+<a href="https://www.gamestar.de/kalender/xmas2026,18/">GameStar</a><br>
+<a href="https://www.alternate.de/Adventskalender">Alternate</a><br>
+<a href="https://www.adventure-treff.de/">Adventure-Treff</a> – Rätsel-Kalender
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>▶️ YouTube-Kanäle (allgemein)</h3>
+<sub>Liste folgt</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🔒 Privat (verschlüsselt)</h3>
+Weitere Listen nur mit Passwort – <sub>wird noch eingerichtet</sub>
+</td>
+</tr>
+</table>
+
+<img src="img/btn3/trenner.svg" width="100%" alt="">
+
+<a href="https://vrilyassluxion.github.io/"><img src="img/btn3/wissen.svg" width="100%" alt="Wissen & Links · Knowledge"></a>
 
 <table>
 <tr>
@@ -100,7 +320,7 @@ Recommended trading channels with a short description.
 </tr>
 </table>
 
----
+<img src="img/btn3/trenner.svg" width="100%" alt="">
 
 **Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 

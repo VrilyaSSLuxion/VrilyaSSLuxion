@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2a1236"/><stop offset="1" stop-color="#140a1b"/></linearGradient></defs>
+<rect x="2" y="2" width="996" height="72" rx="14" fill="url(#g)" stroke="#f6c453" stroke-width="3"/>
+<rect x="2" y="2" width="12" height="72" rx="6" fill="#f6c453"/>
+<text x="34" y="50" font-size="36" font-weight="800" fill="#f4eef8">🪟 Windows Tools</text>
+<line x1="810" y1="16" x2="810" y2="60" stroke="#f6c453" stroke-opacity=".55" stroke-width="2"/>
+<text x="832" y="48" font-size="24" font-weight="700" fill="#f6c453">öffnen ↗</text>
+</svg>
