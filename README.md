@@ -179,41 +179,105 @@ Colourful learning materials to print – for preschool and the first school yea
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>📺 TV-Shows &amp; Anime-Listen</h3>
-<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge? (z. B. The Curse of Oak Island)<br>
-<a href="https://anilist.co/">AniList</a> – Anime suchen &amp; Liste führen<br>
-<sub>Gold-TV, TV-Serien, Filme, Anime-Liste: folgen</sub>
+<h3>🤖 KI</h3>
+<a href="https://claude.ai/">Claude</a><br>
+<a href="https://chatgpt.com/">ChatGPT</a><br>
+<a href="https://chat.deepseek.com/">DeepSeek</a><br>
+<a href="https://chat.qwen.ai/">Qwen</a><br>
+<b>KI-Begleiter:</b> <a href="https://elushis.itch.io/cielchan-desktop-ai-companion-free">CielChan</a> – Anime-KI für den Desktop, offline
+</td>
+<td width="50%" valign="top">
+<h3>📧 E-Mail</h3>
+<a href="https://mail.google.com/">Gmail</a><br>
+<a href="https://mail.proton.me/">Proton Mail</a> – verschlüsselt<br>
+<a href="https://web.de/">WEB.DE</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📈 Trading – Charts &amp; Plattformen</h3>
+<a href="https://www.tradingview.com/">TradingView</a><br>
+<a href="https://alertsify.com/tradingview-alternative">Alertsify</a> – kostenlose TradingView-Alternative<br>
+<a href="https://www.luxalgo.com/">LuxAlgo</a><br>
+<a href="https://zalgo.trade/">Zalgo</a> – Charts mit eingebauter KI<br>
+<a href="https://openmarket.xyz/">OpenMarket</a><br>
+<a href="https://dexscreener.com/">DexScreener</a> – Krypto-Coins auf Solana &amp; Co.<br>
+<a href="https://thefreechart.com/de">TheFreeChart</a> – Börsengeschichte
+</td>
+<td width="50%" valign="top">
+<h3>🔥 Trading – Liquidationen &amp; Stimmung</h3>
+<a href="https://futuresfeargreed.com/">Futures Fear &amp; Greed</a> – Original-Index<br>
+<a href="https://www.coinglass.com/LiquidationHeatMap">CoinGlass</a> – Liquidation Heatmap<br>
+<a href="https://coinank.com/chart/derivatives/liq-heat-map/BTCUSDT/1d">CoinAnk</a> – Liquidation Heatmap<br>
+<a href="https://liquidate.fun/">liquidate.fun</a> – Liquidationen live
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏦 Börsen &amp; Broker</h3>
+<a href="https://www.bitunix.com/">Bitunix</a><br>
+<a href="https://bingx.com/">BingX</a><br>
+<a href="https://roboforex.com/forex-trading/platforms/metatrader5-mt5/">RoboForex</a> – MetaTrader 4 &amp; 5 Download
+</td>
+<td width="50%" valign="top">
+<h3>🎲 Binäroptionen</h3>
+<a href="https://pocketoption.com/">Pocket Option</a><br>
+<a href="https://pocketsniper.com/">PocketSniper</a> – Money-Management für Pocket Option<br>
+babaoption.com – <sub>wird noch geprüft</sub><br>
+<sub>⚠️ Hohes Risiko – keine Anlageberatung</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧰 Indikatoren, EAs &amp; Lernen</h3>
+<a href="https://jazibtrading.com/">JazibTrading</a> – kostenlose Forex-EAs &amp; Indikatoren<br>
+<a href="https://ritishlabs.com/free-resources">RitishLabs</a> – KI-Trading-Bot-Anleitungen<br>
+<a href="https://www.wwa.pro/">WWA</a> – Wealth Warriors Alliance
+</td>
+<td width="50%" valign="top">
+<h3>📺 TV-Shows &amp; Serien-Planer</h3>
+<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge?<br>
+<a href="https://tomodachi.de/japan-tv-planer/">Japan TV-Planer</a> – Anime no Tomodachi e.V.<br>
+<a href="https://anilist.co/">AniList</a> – Anime-Liste<br>
+<a href="https://www.toggo.de/">TOGGO</a> – z. B. Pokémon Horizonte
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🥇 Gold-TV</h3>
+Gold Rush · The Curse of Oak Island · Treasure Island · Archive X · The Proof Is Out There · Mysteries from Above · The Unbelievable (Dan Aykroyd) · Paranormal Caught on Camera · A Very Haunted Renovation · Shadows &amp; Dust · 1 Euro House · Michael Palin in the Philippines · LEGO One Piece · Eat Well For Less NZ · Jamie's 20 Minute Meals
 </td>
 <td width="50%" valign="top">
 <h3>📻 Online-Radio</h3>
-<a href="https://www.coasttocoastam.com/">Coast to Coast AM</a> – nächtliche US-Radioshow (Mystery, Wissenschaft)<br>
+<a href="https://www.coasttocoastam.com/">Coast to Coast AM</a> – US-Nachtradio: Mystery &amp; Wissenschaft<br>
 <a href="https://cropfm.at/">CROPfm</a> – Netzradio mit Livestream &amp; Archiv
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📰 Nachrichten</h3>
+<h3>📰 Nachrichten &amp; Grenzwissen</h3>
 <a href="https://www.grewi.de/">GreWi</a> – Grenzwissenschaft aktuell
 </td>
 <td width="50%" valign="top">
 <h3>⚡ Freie Energie</h3>
 <b>Bessler-Rad:</b> <a href="http://besslerrad.de/">besslerrad.de</a> · <a href="http://heizungsvergleich.de/bessler1.htm">Geheimnis gelüftet?</a> · <a href="https://www.besslerwheel.com/forum/">BesslerWheel-Forum</a><br>
-<a href="http://borderlands.de/">Borderlands of Science</a> – mit NET-Journal (Neue Energietechnologien)<br>
-<a href="https://www.rexresearch.com/">Rex Research</a> – Archiv zu Erfindungen &amp; Patenten
+<a href="http://borderlands.de/">Borderlands of Science</a> – mit NET-Journal<br>
+<a href="https://www.rexresearch.com/">Rex Research</a> – Erfindungen &amp; Patente
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📈 Trading-Webseiten</h3>
-<a href="https://futuresfeargreed.com/">Futures Fear &amp; Greed</a> – Original-Index<br>
-<a href="https://www.bitunix.com/">Bitunix</a> – Krypto-Börse<br>
-BingX – <sub>Link folgt</sub>
+<h3>🎮 Games</h3>
+<a href="https://www.adventure-treff.de/">Adventure-Treff</a><br>
+<a href="https://www.adventurecorner.de/">Adventure Corner</a><br>
+<a href="https://www.speedrun.com/">Speedrun.com</a><br>
+<a href="https://www.systemrequirementslab.com/cyri">Can You Run It</a> – läuft das Spiel auf meinem PC?
 </td>
 <td width="50%" valign="top">
-<h3>🎲 Binäroptionen</h3>
-<a href="https://pocketoption.com/">Pocket Option</a><br>
-babaoption.com – <sub>wird noch geprüft</sub><br>
-<sub>⚠️ Hohes Risiko – keine Anlageberatung</sub>
+<h3>🎁 Adventskalender</h3>
+<a href="https://www.gamestar.de/kalender/xmas2026,18/">GameStar</a><br>
+<a href="https://www.alternate.de/Adventskalender">Alternate</a><br>
+<a href="https://www.adventure-treff.de/">Adventure-Treff</a> – Rätsel-Kalender
 </td>
 </tr>
 <tr>
