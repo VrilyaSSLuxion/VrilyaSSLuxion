@@ -112,30 +112,38 @@ Colourful learning materials to print – for preschool and the first school yea
 
 <a href="https://www.mozilla.org/firefox/"><img src="img/btn3/firefox.svg" width="100%" alt="Firefox – Add-ons & Theme"></a>
 
-<sub>🚧 Im Aufbau – Liste wird noch vervollständigt · <i>under construction</i></sub>
+<sub>🚧 Im Aufbau · <i>under construction</i></sub>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>🧩 Add-ons</h3>
+<td width="62%" valign="top">
+<h3>🧩 Add-ons (16)</h3>
 <table>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Adblock+Plus">Adblock Plus</a></td><td>Werbung blocken</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/addon/ublock-origin/">uBlock Origin</a></td><td>sparsamer Werbeblocker</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+DownloadHelper">Video DownloadHelper</a></td><td>Videos von Webseiten speichern</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+Speed+Controller">Video Speed Controller</a></td><td>Videos schneller/langsamer abspielen</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Lightshot">Lightshot</a></td><td>Screenshot-Werkzeug</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Imagus">Imagus</a></td><td>Bilder beim Drüberfahren vergrößern</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Uhrzeiten anderer Zeitzonen in der Leiste</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Go+To+Playing+Tab">Go To Playing Tab</a></td><td>springt zum Tab, der gerade Ton abspielt</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Dark+Reader">Dark Reader</a></td><td>dunkler Modus für jede Seite</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradingView+Enhancement+Suite">TradingView Enhancement Suite</a></td><td>Zusatzfunktionen für TradingView</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Matrix+New+Tab">Matrix New Tab</a></td><td>Matrix-Regen im neuen Tab</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Media+Downloader+Unleashed">Media Downloader Unleashed</a></td><td>Medien herunterladen</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Easy+Youtube+Video+Downloader+Express">Easy Youtube Video Downloader Express</a></td><td>YouTube als MP3/MP4</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Media+Downloader+Unleashed">Media Downloader Unleashed!!</a></td><td>Videos, Musik, Untertitel laden</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=IDM+Integration+Module">IDM Integration Module</a></td><td>Internet Download Manager im Browser</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+Speed+Controller">Video Speed Controller</a></td><td>Videos schneller/langsamer</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Go+To+Playing+Tab">Go To Playing Tab</a></td><td>springt zum Tab mit Ton</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Imagus">Imagus</a></td><td>Bilder beim Drüberfahren groß</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Weltuhren unten – bei mir auf Handelszeiten eingestellt (Tokio 1–10, London 9–18, New York 14–23 Uhr)</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradeSage">TradeSage – TradingView Enhancement Suite</a></td><td>Trading-Helfer mit Pine-Script-Generator</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=eBacktesting">eBacktesting.com</a></td><td>Trades in TradingView simulieren &amp; Journal</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradingView+Adblock+Panel+Remover">TradingView Adblock Panel Remover</a></td><td>entfernt das Adblock-Fenster bei TradingView</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Torrent+Finder">Torrent Finder</a></td><td>Suche über Torrent-Finder.com</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Anpassbare+Tableistenfarbe">Anpassbare Tableistenfarbe</a></td><td>Tab-Leiste in Seitenfarbe</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Google+Meet+Matrix+Rain">Google Meet Matrix Rain</a></td><td>Matrix-Regen in Google Meet</td></tr>
 </table>
 </td>
-<td width="50%" valign="top">
-<h3>🎨 Theme</h3>
-<b><a href="https://addons.mozilla.org/de/firefox/search/?q=Animated+Matrix+Reloaded">Animated Matrix Reloaded</a></b> – animierter Matrix-Hintergrund für Firefox <sub>(Name wird noch geprüft)</sub>
+<td width="38%" valign="top">
+<h3>🎨 Themes</h3>
+⭐ <b><a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-reloaded/">Animated Matrix Reloaded</a></b> – <b>mein aktives Theme</b> (von Marac), Matrix mit bunteren Farben<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-gif/">Animated Matrix</a> – das Original (von trinxery)<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/hacker-animated/">Hacker (Animated)</a> – animierter Code in Grün (von That Tall Guy)
+<h3>🆕 Neuer Tab</h3>
+<a href="https://addons.mozilla.org/de/firefox/addon/matrix-new-tab-replacer/">Matrix new tab</a> – Matrix-Hintergrund mit Wetter, Krypto und Kalender (von Trefmat)
 </td>
 </tr>
 </table>
@@ -170,12 +178,51 @@ Colourful learning materials to print – for preschool and the first school yea
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>📺 Serien &amp; TV</h3>
-<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge meiner Serien?
+<h3>📺 TV-Shows &amp; Anime-Listen</h3>
+<a href="https://next-episode.net/">Next Episode</a> – wann kommt die nächste Folge? (z. B. The Curse of Oak Island)<br>
+<a href="https://anilist.co/">AniList</a> – Anime suchen &amp; Liste führen<br>
+<sub>Gold-TV, TV-Serien, Filme, Anime-Liste: folgen</sub>
 </td>
 <td width="50%" valign="top">
-<h3>🍥 Anime</h3>
-<a href="https://www.crunchyroll.com/de/">Crunchyroll</a> – Platzhalter, Liste folgt
+<h3>📻 Online-Radio</h3>
+<a href="https://www.coasttocoastam.com/">Coast to Coast AM</a> – nächtliche US-Radioshow (Mystery, Wissenschaft)<br>
+<a href="https://cropfm.at/">CROPfm</a> – Netzradio mit Livestream &amp; Archiv
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📰 Nachrichten</h3>
+<a href="https://www.grewi.de/">GreWi</a> – Grenzwissenschaft aktuell
+</td>
+<td width="50%" valign="top">
+<h3>⚡ Freie Energie</h3>
+<b>Bessler-Rad:</b> <a href="http://besslerrad.de/">besslerrad.de</a> · <a href="http://heizungsvergleich.de/bessler1.htm">Geheimnis gelüftet?</a> · <a href="https://www.besslerwheel.com/forum/">BesslerWheel-Forum</a><br>
+<a href="http://borderlands.de/">Borderlands of Science</a> – mit NET-Journal (Neue Energietechnologien)<br>
+<a href="https://www.rexresearch.com/">Rex Research</a> – Archiv zu Erfindungen &amp; Patenten
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📈 Trading-Webseiten</h3>
+<a href="https://futuresfeargreed.com/">Futures Fear &amp; Greed</a> – Original-Index<br>
+<a href="https://www.bitunix.com/">Bitunix</a> – Krypto-Börse<br>
+BingX – <sub>Link folgt</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🎲 Binäroptionen</h3>
+<a href="https://pocketoption.com/">Pocket Option</a><br>
+babaoption.com – <sub>wird noch geprüft</sub><br>
+<sub>⚠️ Hohes Risiko – keine Anlageberatung</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>▶️ YouTube-Kanäle (allgemein)</h3>
+<sub>Liste folgt</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🔒 Privat (verschlüsselt)</h3>
+Weitere Listen nur mit Passwort – <sub>wird noch eingerichtet</sub>
 </td>
 </tr>
 </table>
