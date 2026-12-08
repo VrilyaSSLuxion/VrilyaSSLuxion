@@ -116,7 +116,19 @@ Colourful learning materials to print – for preschool and the first school yea
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="top">
+<h3>🎨 Themes</h3>
+⭐ <b><a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-reloaded/">Animated Matrix Reloaded</a></b> – <b>mein aktives Theme</b> (von Marac), Matrix mit bunteren Farben<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-gif/">Animated Matrix</a> – das Original (von trinxery)<br><br>
+<a href="https://addons.mozilla.org/de/firefox/addon/hacker-animated/">Hacker (Animated)</a> – animierter Code in Grün (von That Tall Guy)
+</td>
+<td width="40%" valign="top">
+<h3>🆕 Neuer Tab</h3>
+<a href="https://addons.mozilla.org/de/firefox/addon/matrix-new-tab-replacer/">Matrix new tab</a> – Matrix-Hintergrund mit Wetter, Krypto und Kalender (von Trefmat)
+</td>
+</tr>
+</table>
+
 <h3>🧩 Add-ons (16)</h3>
 <table>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Adblock+Plus">Adblock Plus</a></td><td>Werbung blocken</td></tr>
@@ -128,24 +140,13 @@ Colourful learning materials to print – for preschool and the first school yea
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Video+Speed+Controller">Video Speed Controller</a></td><td>Videos schneller/langsamer</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Go+To+Playing+Tab">Go To Playing Tab</a></td><td>springt zum Tab mit Ton</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Imagus">Imagus</a></td><td>Bilder beim Drüberfahren groß</td></tr>
-<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Weltuhren unten – bei mir auf Handelszeiten eingestellt (Tokio 1–10, London 9–18, New York 14–23 Uhr)</td></tr>
+<tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=FoxClocks">FoxClocks</a></td><td>Weltuhren unten in der Leiste<br><sub>bei mir: Handelszeiten Tokio 1–10 · London 9–18 · New York 14–23 Uhr</sub></td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradeSage">TradeSage – TradingView Enhancement Suite</a></td><td>Trading-Helfer mit Pine-Script-Generator</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=eBacktesting">eBacktesting.com</a></td><td>Trades in TradingView simulieren &amp; Journal</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=TradingView+Adblock+Panel+Remover">TradingView Adblock Panel Remover</a></td><td>entfernt das Adblock-Fenster bei TradingView</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Torrent+Finder">Torrent Finder</a></td><td>Suche über Torrent-Finder.com</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Anpassbare+Tableistenfarbe">Anpassbare Tableistenfarbe</a></td><td>Tab-Leiste in Seitenfarbe</td></tr>
 <tr><td><a href="https://addons.mozilla.org/de/firefox/search/?q=Google+Meet+Matrix+Rain">Google Meet Matrix Rain</a></td><td>Matrix-Regen in Google Meet</td></tr>
-</table>
-</td>
-<td width="38%" valign="top">
-<h3>🎨 Themes</h3>
-⭐ <b><a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-reloaded/">Animated Matrix Reloaded</a></b> – <b>mein aktives Theme</b> (von Marac), Matrix mit bunteren Farben<br><br>
-<a href="https://addons.mozilla.org/de/firefox/addon/animated-matrix-gif/">Animated Matrix</a> – das Original (von trinxery)<br><br>
-<a href="https://addons.mozilla.org/de/firefox/addon/hacker-animated/">Hacker (Animated)</a> – animierter Code in Grün (von That Tall Guy)
-<h3>🆕 Neuer Tab</h3>
-<a href="https://addons.mozilla.org/de/firefox/addon/matrix-new-tab-replacer/">Matrix new tab</a> – Matrix-Hintergrund mit Wetter, Krypto und Kalender (von Trefmat)
-</td>
-</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
