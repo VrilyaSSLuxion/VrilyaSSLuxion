@@ -80,11 +80,13 @@ Programs and web apps for PC and phone, plus small helper scripts.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/wlan-passwoerter"><img src="img/wlan-passwoerter.png" alt="WLAN passwords (example data)"></a>
 <h3>📶 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/wlan-passwoerter">WLAN passwords · WLAN-Passwörter</a></h3>
 Shows all Wi-Fi networks saved on your own PC together with their password – one double-click, optionally saved as a text file on the desktop.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/wlan-passwoerter/WLAN-Passwoerter_v1.bat">Download (BAT, Windows)</a> · admin prompt required · only for your own PC</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/projekt-holen"><img src="img/projekt-holen.png" alt="Fetch project"></a>
 <h3>📥 <a href="https://github.com/VrilyaSSLuxion/windows-tools/tree/main/projekt-holen">Fetch project · Projekt holen</a></h3>
 Fetches a project folder from GitHub to the PC – with a folder picker for the target.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> – all small helper scripts</sub>
