@@ -92,6 +92,34 @@ Fetches a project folder from GitHub to the PC – with a folder picker for the 
 <sub><a href="https://github.com/VrilyaSSLuxion/windows-tools">windows-tools</a> – all small helper scripts</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool"><img src="img/windows-repair-tool.png" alt="Windows Repair Tool"></a>
+<h3>🛠️ <a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool">Windows Repair Tool</a></h3>
+Repairs damaged Windows system files from a menu – DISM first, then SFC, in the right order. For after a power cut, blue screens or sudden error messages.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/RepairTool.bat">Download (BAT, Windows)</a> · run as administrator · 🇩🇪 German interface</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter"><img src="img/argos-abo-waechter.png" alt="Argos Abo-Wächter"></a>
+<h3>🛡️ <a href="https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter">Argos Subscription Guard · Abo-Wächter</a></h3>
+Subscriptions, costs and cancellation deadlines at a glance, plus devices and to-dos – encrypted on your own PC.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter/releases/latest">Download v3 (Windows)</a> · web app included</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker"><img src="img/argos-tracker.png" alt="ARGOS-Tracker"></a>
+<h3>📡 <a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker">ARGOS-Tracker</a></h3>
+Early warning for public investment signals: SEC filings, ad hoc announcements and news for your watchlist – with alarm and a bar above the taskbar.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker/releases/latest">Download v13 (Windows)</a> · not financial advice</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/A3-All-Accounts-App"><img src="img/a3-all-accounts-app.png" alt="A3 – All Accounts App"></a>
+<h3>🔐 <a href="https://github.com/VrilyaSSLuxion/A3-All-Accounts-App">A3 – All Accounts App</a></h3>
+Accounts, subscriptions, contracts, websites and TV series in one place – encrypted on your own PC.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/A3-All-Accounts-App/releases/latest">Download v2 (Windows)</a></sub>
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
@@ -324,6 +352,6 @@ Recommended trading channels with a short description.
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
 
-**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
+**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
 <sub>🇩🇪 Deutsch: Die Website gibt es auf Deutsch, Englisch und Arabisch (Sprachwahl oben rechts). Keine Anlageberatung. „Smart Money Fear & Greed“ ist ein Nachbau im Stil von Smart Money Crypto – keine offizielle Seite.</sub>
