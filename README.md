@@ -58,6 +58,15 @@ Fibonacci overlay (SK system) on top of any chart, with setups and TradingView-l
 Unofficial community build of the free Quant Terminal with a Windows launcher, banner switch and draggable drawings (MIT).
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📉 <a href="https://vrilyassluxion.github.io/tools/realized-price/">BTC Realized Price · Cycle bottom</a></h3>
+TradingView indicator and strategy (Pine v6): Realized Price from several sources, 10 cycle indicators and a bottom probability in %, with buy/sell at the Realized Price crossing.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView">Code &amp; all versions</a> · 🇩🇪 Realized-Price-Indikator</sub>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
@@ -352,6 +361,6 @@ Recommended trading channels with a short description.
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
 
-**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
+**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [BTC-RealizedPrice](https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
 <sub>🇩🇪 Deutsch: Die Website gibt es auf Deutsch, Englisch und Arabisch (Sprachwahl oben rechts). Keine Anlageberatung. „Smart Money Fear & Greed“ ist ein Nachbau im Stil von Smart Money Crypto – keine offizielle Seite.</sub>
