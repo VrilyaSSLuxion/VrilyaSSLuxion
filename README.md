@@ -79,6 +79,10 @@ TradingView indicator and strategy (Pine v6): Realized Price from several source
 <sub><a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView">Code &amp; all versions</a> · 🇩🇪 Realized-Price-Indikator</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5"><img src="img/smc-lite-mt5.png" alt="SMC Lite v2 for MetaTrader 5"></a>
+<h3>🧱 <a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5">SMC Lite BUY / SELL – MT5</a></h3>
+MetaTrader 5 version of FluidTrades SMC Lite (by Pmgjiv): supply and demand zones. New in v2: buy/sell signals at the zones, position boxes, optional filters such as the 200 EMA and a backtest table.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5/releases/tag/v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
 </table>
