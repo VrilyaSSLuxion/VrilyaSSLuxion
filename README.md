@@ -85,6 +85,16 @@ MetaTrader 5 version of FluidTrades SMC Lite (by Pmgjiv): supply and demand zone
 <sub><a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5/releases/tag/v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5"><img src="img/chandelier-exit-mt5.png" alt="Chandelier Exit v3 for MetaTrader 5"></a>
+<h3>🕯️ <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Chandelier Exit – MT5</a></h3>
+MetaTrader 5 version of Chandelier Exit (by everget): ATR stop line with buy/sell signals, position boxes and a dashboard with win rate, streaks and result in R. New in v3: optional minimum stop distance.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5/releases/tag/v3">Download v3 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
@@ -379,6 +389,6 @@ Recommended trading channels with a short description.
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
 
-**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [BTC-RealizedPrice](https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView) · [VuManChu-Cipher-B-MT5](https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
+**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [BTC-RealizedPrice](https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView) · [VuManChu-Cipher-B-MT5](https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5) · [Chandelier-Exit-MT5](https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
 <sub>🇩🇪 Deutsch: Die Website gibt es auf Deutsch, Englisch und Arabisch (Sprachwahl oben rechts). Keine Anlageberatung. „Smart Money Fear & Greed“ ist ein Nachbau im Stil von Smart Money Crypto – keine offizielle Seite.</sub>
