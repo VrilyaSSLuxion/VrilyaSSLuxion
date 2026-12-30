@@ -74,9 +74,10 @@ A signal only counts when VuManChu Cipher B and SMC Lite (by Pmgjiv) agree. New 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📉 <a href="https://vrilyassluxion.github.io/tools/realized-price/">BTC Realized Price · Cycle bottom</a></h3>
-TradingView indicator and strategy (Pine v6): Realized Price from several sources, 10 cycle indicators and a bottom probability in %, with buy/sell at the Realized Price crossing.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView">Code &amp; all versions</a> · 🇩🇪 Realized-Price-Indikator</sub>
+<a href="https://vrilyassluxion.github.io/tools/realized-price/"><img src="img/realized-price-mt5.jpg" alt="BTC Realized Price for TradingView and MetaTrader 5"></a>
+<h3>📉 <a href="https://vrilyassluxion.github.io/tools/realized-price/">BTC Realized Price – TradingView + MT5</a></h3>
+Buy/sell at every crossing of the Realized Price, 10 cycle indicators and a bottom probability in %. For TradingView (indicator and strategy, Pine v6) and new in V4 for MetaTrader 5: indicator, expert advisor and backtest 2015–2026.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView/releases/tag/v4">Download (MT5, ZIP)</a> · <a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/VrilyaSSLuxion/SMC-Lite-MT5"><img src="img/smc-lite-mt5.png" alt="SMC Lite v2 for MetaTrader 5"></a>
