@@ -60,6 +60,20 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-cipher-b-mt5"><img src="img/vumanchu-cipher-b-mt5.png" alt="VuManChu Cipher B V14 for MetaTrader 5"></a>
+<h3>🌊 <a href="https://vrilyassluxion.github.io/tools/#/vumanchu-cipher-b-mt5">VuManChu Cipher B – MT5</a></h3>
+MetaTrader 5 version of the indicator by VuManChu: buy/sell signals, divergences, position boxes and a backtest table on the chart. New in V14: trend filters such as the 200 EMA from the 4h chart.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/v14">Download V14 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-smc-kombi-mt5"><img src="img/vumanchu-smc-kombi-mt5.png" alt="VuManChu + SMC Kombi v2 for MetaTrader 5"></a>
+<h3>🧲 <a href="https://vrilyassluxion.github.io/tools/#/vumanchu-smc-kombi-mt5">VuManChu + SMC Kombi – MT5</a></h3>
+A signal only counts when VuManChu Cipher B and SMC Lite (by Pmgjiv) agree. New in v2: price must first reach a supply or demand zone, the zone must hold, then the signal counts.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/kombi-v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>📉 <a href="https://vrilyassluxion.github.io/tools/realized-price/">BTC Realized Price · Cycle bottom</a></h3>
 TradingView indicator and strategy (Pine v6): Realized Price from several sources, 10 cycle indicators and a bottom probability in %, with buy/sell at the Realized Price crossing.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView">Code &amp; all versions</a> · 🇩🇪 Realized-Price-Indikator</sub>
@@ -361,6 +375,6 @@ Recommended trading channels with a short description.
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
 
-**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [BTC-RealizedPrice](https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
+**Repositories:** [fear-greed-code](https://github.com/VrilyaSSLuxion/fear-greed-code) – program code, all versions · [ticker](https://github.com/VrilyaSSLuxion/ticker) · [fib-overlay](https://github.com/VrilyaSSLuxion/fib-overlay) · [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) · [windows-tools](https://github.com/VrilyaSSLuxion/windows-tools) · [Windows-Repair-Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool) · [Argos-Abo-Waechter](https://github.com/VrilyaSSLuxion/Argos-Abo-Waechter) · [ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) · [A3](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App) · [BTC-RealizedPrice](https://github.com/VrilyaSSLuxion/BTC-RealizedPrice-CycleBottom-TradingView) · [VuManChu-Cipher-B-MT5](https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5) · [VrilyaSSLuxion.github.io](https://github.com/VrilyaSSLuxion/VrilyaSSLuxion.github.io) – the published website
 
 <sub>🇩🇪 Deutsch: Die Website gibt es auf Deutsch, Englisch und Arabisch (Sprachwahl oben rechts). Keine Anlageberatung. „Smart Money Fear & Greed“ ist ein Nachbau im Stil von Smart Money Crypto – keine offizielle Seite.</sub>
