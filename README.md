@@ -94,6 +94,10 @@ MetaTrader 5 version of Chandelier Exit (by everget): ATR stop line with buy/sel
 <sub><a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5/releases/tag/v3">Download v3 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5"><img src="img/ta-helper-mt5.png" alt="TA Helper V2 for MetaTrader 5"></a>
+<h3>🗳️ <a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5">TA Helper BUY / SELL – MT5</a></h3>
+MetaTrader 5 version of TACT (by despotak): 32 technical checks vote from STRONG SELL to STRONG BUY. With position boxes, backtest table and candle countdown. New in V2: higher-timeframe filter. An EA for demo accounts is included.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
 </table>
