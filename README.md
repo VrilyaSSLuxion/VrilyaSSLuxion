@@ -100,6 +100,14 @@ MetaTrader 5 version of TACT (by despotak): 32 technical checks vote from STRONG
 <sub><a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5"><img src="img/rsi-signals-mt5.png" alt="VrilyaSS RSI Signals v2 for MetaTrader 5"></a>
+<h3>🎯 <a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5">RSI Signals BUY / SELL – MT5</a></h3>
+MetaTrader 5 version of RSI Signals (by HamidBox): buy/sell signals from RSI and engulfing candles, optional hammer, shooting star and two-bar patterns. New in v2: position boxes and a dashboard with win rate and result in R.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5/releases/tag/v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
