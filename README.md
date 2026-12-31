@@ -60,16 +60,16 @@ Unofficial community build of the free Quant Terminal with a Windows launcher, b
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-cipher-b-mt5"><img src="img/vumanchu-cipher-b-mt5.png" alt="VuManChu Cipher B V14 for MetaTrader 5"></a>
+<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-cipher-b-mt5"><img src="img/vumanchu-cipher-b-v16-mt5.png" alt="VuManChu Cipher B V16 for MetaTrader 5"></a>
 <h3>🌊 <a href="https://vrilyassluxion.github.io/tools/#/vumanchu-cipher-b-mt5">VuManChu Cipher B – MT5</a></h3>
-MetaTrader 5 version of the indicator by VuManChu: buy/sell signals, divergences, position boxes and a backtest table on the chart. New in V14: trend filters such as the 200 EMA from the 4h chart.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/v14">Download V14 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface</sub>
+MetaTrader 5 version of the indicator by VuManChu: buy/sell signals, divergences, position boxes and a backtest table on the chart. New in V16: a candle close countdown and a clean box for the current signal only.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/v16">Download V16 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-smc-kombi-mt5"><img src="img/vumanchu-smc-kombi-mt5.png" alt="VuManChu + SMC Kombi v2 for MetaTrader 5"></a>
+<a href="https://vrilyassluxion.github.io/tools/#/vumanchu-smc-kombi-mt5"><img src="img/vumanchu-smc-kombi-v4-mt5.png" alt="VuManChu + SMC Kombi v4 for MetaTrader 5"></a>
 <h3>🧲 <a href="https://vrilyassluxion.github.io/tools/#/vumanchu-smc-kombi-mt5">VuManChu + SMC Kombi – MT5</a></h3>
-A signal only counts when VuManChu Cipher B and SMC Lite (by Pmgjiv) agree. New in v2: price must first reach a supply or demand zone, the zone must hold, then the signal counts.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/kombi-v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+A signal only counts when VuManChu Cipher B and SMC Lite (by Pmgjiv) agree. New in v4: a zone from a higher timeframe such as H4 is rejected, then the signal on your chart counts.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5/releases/tag/kombi-v4">Download v4 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VuManChu-Cipher-B-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
 <tr>
