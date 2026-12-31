@@ -121,6 +121,12 @@ MetaTrader 5 version of OTT (by KivancOzbilgic, idea by Anıl Özekşi): trend l
 Buy/sell signals when the Adaptive ATR Trend (by AKORDERFLOW2) turns and the Klinger volume columns confirm it, after a strategy by TRADING OF DK. With position boxes, dashboard, backtest table and candle countdown. For TradingView (indicator and strategy, Pine v6) and MetaTrader 5.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger/releases/tag/v1">Download V1</a> · <a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Trendlines-Support-Resistance-MT5"><img src="img/trendlines-sr-mt5.png" alt="Trendlines, Support and Resistance V2 for MetaTrader 5"></a>
+<h3>📐 <a href="https://github.com/VrilyaSSLuxion/Trendlines-Support-Resistance-MT5">Trendlines, Support &amp; Resistance BUY / SELL – MT5</a></h3>
+MetaTrader 5 version of Trend Lines, Supports and Resistances (by ismailcarlik): automatic trend lines and zones with buy/sell signals on a break, position boxes, dashboard, backtest table and candle countdown. New in V2: more signal types and optional filters. An EA for demo accounts is included.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Trendlines-Support-Resistance-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Trendlines-Support-Resistance-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
 </tr>
 </table>
 
