@@ -88,10 +88,10 @@ MetaTrader 5 version of FluidTrades SMC Lite (by Pmgjiv): supply and demand zone
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5"><img src="img/chandelier-exit-mt5.png" alt="Chandelier Exit v3 for MetaTrader 5"></a>
+<a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5"><img src="img/chandelier-exit-mt5.png" alt="Chandelier Exit v4 for MetaTrader 5"></a>
 <h3>🕯️ <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Chandelier Exit – MT5</a></h3>
-MetaTrader 5 version of Chandelier Exit (by everget): ATR stop line with buy/sell signals, position boxes and a dashboard with win rate, streaks and result in R. New in v3: optional minimum stop distance.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5/releases/tag/v3">Download v3 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+MetaTrader 5 version of Chandelier Exit (by everget): ATR stop line with buy/sell signals, position boxes and a dashboard with win rate, streaks and result in R. New in v4: five stop-loss types (line, signal candle, swing, ATR, points) and an optional stop buffer.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5/releases/tag/v4">Download v4 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Chandelier-Exit-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/VrilyaSSLuxion/TA-Helper-MT5"><img src="img/ta-helper-mt5.png" alt="TA Helper V2 for MetaTrader 5"></a>
