@@ -107,6 +107,12 @@ MetaTrader 5 version of TACT (by despotak): 32 technical checks vote from STRONG
 MetaTrader 5 version of RSI Signals (by HamidBox): buy/sell signals from RSI and engulfing candles, optional hammer, shooting star and two-bar patterns. New in v2: position boxes and a dashboard with win rate and result in R.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5/releases/tag/v2">Download v2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VrilyaSS-RSI-Signals-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5"><img src="img/optimized-trend-tracker-mt5.png" alt="Optimized Trend Tracker V2 for MetaTrader 5"></a>
+<h3>📈 <a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5">Optimized Trend Tracker (OTT) – MT5</a></h3>
+MetaTrader 5 version of OTT (by KivancOzbilgic, idea by Anıl Özekşi): trend line with buy/sell signals, position boxes, dashboard, backtest table and candle countdown. New in V2: optional filters and more exits. An EA for demo accounts is included.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
 </tr>
 </table>
 
