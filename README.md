@@ -114,6 +114,14 @@ MetaTrader 5 version of OTT (by KivancOzbilgic, idea by Anıl Özekşi): trend l
 <sub><a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Optimized-Trend-Tracker-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger"><img src="img/atr-trend-klinger.png" alt="ATR Trend + Klinger V1 for TradingView and MetaTrader 5"></a>
+<h3>🌗 <a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger">ATR Trend + Klinger BUY / SELL – TradingView + MT5</a></h3>
+Buy/sell signals when the Adaptive ATR Trend (by AKORDERFLOW2) turns and the Klinger volume columns confirm it, after a strategy by TRADING OF DK. With position boxes, dashboard, backtest table and candle countdown. For TradingView (indicator and strategy, Pine v6) and MetaTrader 5.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger/releases/tag/v1">Download V1</a> · <a href="https://github.com/VrilyaSSLuxion/ATR-Trend-Klinger">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
