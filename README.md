@@ -203,7 +203,7 @@ Subscriptions, costs and cancellation deadlines at a glance, plus devices and to
 <a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker"><img src="img/argos-tracker.png" alt="ARGOS-Tracker"></a>
 <h3>📡 <a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker">ARGOS-Tracker</a></h3>
 Early warning for public investment signals: SEC filings, ad hoc announcements and news for your watchlist – with alarm and a bar above the taskbar.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker/releases/latest">Download v13 (Windows)</a> · not financial advice</sub>
+<sub><a href="https://github.com/VrilyaSSLuxion/ARGOS-Tracker/releases/latest">Download v14 (Windows)</a> · not financial advice</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/VrilyaSSLuxion/A3-All-Accounts-App"><img src="img/a3-all-accounts-app.png" alt="A3 – All Accounts App"></a>
