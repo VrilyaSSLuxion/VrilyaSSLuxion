@@ -136,10 +136,10 @@ MetaTrader 5 version of SlhTgh MACD ADX (by slhtgh, code by Sascha Sambale): buy
 <sub><a href="https://github.com/VrilyaSSLuxion/SlhTgh-MACD-ADX-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/SlhTgh-MACD-ADX-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5"><img src="img/gaussian-channel-mt5.png" alt="Gaussian Channel V3 for MetaTrader 5"></a>
+<a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5"><img src="img/gaussian-channel-mt5.png" alt="Gaussian Channel V4 for MetaTrader 5"></a>
 <h3>🌊 <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Gaussian Channel BUY / SELL – MT5</a></h3>
-MetaTrader 5 version of Gaussian Channel [DW] (by DonovanWall): smooth trend channel with buy/sell signals when the color changes, position boxes, dashboard, backtest table and candle countdown. New in V3: filters against sideways markets, trend filters from higher timeframes and the profit factor in the backtest table. An EA for demo accounts is included.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5/releases/tag/v3">Download V3 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+MetaTrader 5 version of Gaussian Channel [DW] (by DonovanWall): smooth trend channel with buy/sell signals when the color changes, position boxes, dashboard, backtest table and candle countdown. New in V4: a cascade where the daily, 4-hour and 1-hour trend must agree before a signal counts, plus four new signal types. An EA for demo accounts is included.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5/releases/tag/v4">Download V4 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
 </table>
