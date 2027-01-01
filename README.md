@@ -142,6 +142,14 @@ MetaTrader 5 version of Gaussian Channel [DW] (by DonovanWall): smooth trend cha
 <sub><a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5/releases/tag/v6">Download V6 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/VrilyaSS-PVSRA-Vector-MT5"><img src="img/pvsra-vector-mt5.png" alt="VrilyaSS PVSRA Vector V2 for MetaTrader 5"></a>
+<h3>🕯️ <a href="https://github.com/VrilyaSSLuxion/VrilyaSS-PVSRA-Vector-MT5">PVSRA Vector BUY / SELL – MT5</a></h3>
+MetaTrader 5 indicator based on Traders Reality Main (by TradersReality): candles colored by volume, open zones, average daily range and sessions, with buy/sell signals, position boxes, dashboard, backtest table and candle countdown. New in V2: nine signal methods compared side by side, three targets and optional filters.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/VrilyaSS-PVSRA-Vector-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/VrilyaSS-PVSRA-Vector-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
+</tr>
 </table>
 
 <img src="img/btn3/trenner.svg" width="100%" alt="">
