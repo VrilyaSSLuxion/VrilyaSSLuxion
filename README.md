@@ -135,6 +135,12 @@ MetaTrader 5 version of Trend Lines, Supports and Resistances (by ismailcarlik):
 MetaTrader 5 version of SlhTgh MACD ADX (by slhtgh, code by Sascha Sambale): buy/sell signals when the MACD crosses and the ADX confirms a trend, with position boxes, dashboard, backtest table and candle countdown. New in V2: trend mode, optional filters and more exits. An EA for demo accounts is included.<br>
 <sub><a href="https://github.com/VrilyaSSLuxion/SlhTgh-MACD-ADX-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/SlhTgh-MACD-ADX-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5"><img src="img/gaussian-channel-mt5.png" alt="Gaussian Channel V2 for MetaTrader 5"></a>
+<h3>🌊 <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Gaussian Channel BUY / SELL – MT5</a></h3>
+MetaTrader 5 version of Gaussian Channel [DW] (by DonovanWall): smooth trend channel with buy/sell signals when the color changes, position boxes, dashboard, backtest table and candle countdown. New in V2: more signal types, optional filters and more exits. An EA for demo accounts is included.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5/releases/tag/v2">Download V2 (MT5)</a> · <a href="https://github.com/VrilyaSSLuxion/Gaussian-Channel-MT5">Code &amp; all versions</a> · 🇩🇪 German interface · not financial advice</sub>
+</td>
 </tr>
 </table>
 
